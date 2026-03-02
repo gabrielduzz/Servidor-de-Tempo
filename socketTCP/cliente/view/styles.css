@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&display=swap');
+
+.quattrocento-bold {
+    font-family: "Quattrocento", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+AnchorPane {
+    -fx-font-family: 'Quattrocento';
+}
+
+TextField {
+    -fx-background-radius: 15;
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+}
+
+
+TextField .text {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0.5em;
+}
